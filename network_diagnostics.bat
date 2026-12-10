@@ -1,7 +1,8 @@
 @echo off
 setlocal enabledelayedexpansion
 
-set "LOG_FILE=%~dp0network_diagnostics.log"
+for /f "delims=" %%a in ('powershell -NoProfile -Command "Get-Date -Format 'yyyy-MM-dd_HH-mm-ss'"') do set "TS=%%a"
+set "LOG_FILE=%~dp0diagnostics_!TS!.log"
 
 echo ============================================================================ >> "%LOG_FILE%"
 echo INTERNET AND LOCAL NETWORK DIAGNOSTICS >> "%LOG_FILE%"

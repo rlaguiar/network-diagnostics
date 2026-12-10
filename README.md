@@ -17,7 +17,7 @@ This tool was created after experiencing intermittent connection drops during tw
 
 1. Double-click the `.bat` script or run it from Command Prompt (`cmd.exe`).
 2. Wait for the checks to finish.
-3. Check the generated log file in the script directory (`network_diagnostics.log`).
+3. Check the generated log file in the script directory (`diagnostics_YYYY-MM-DD_HH-MM-SS.log`).
 
 ## Compatibility & Testing
 

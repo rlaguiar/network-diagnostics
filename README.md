@@ -28,6 +28,10 @@ This tool was created after experiencing intermittent connection drops during tw
 
 Generated `.log` files may contain local network details (such as computer name, local IP addresses, and DNS servers) and are excluded from version control via `.gitignore`.
 
+## Scope & Limitations
+
+This script collects raw diagnostic outputs to help isolate connectivity issues—it does not automatically interpret the results or fix network settings. If every check fails (including default gateway detection), the issue is likely local to the device, network adapter, Wi-Fi/cable link, or Windows network stack rather than the ISP.
+
 ## AI Assistance
 
 This script and its documentation were developed and refined with the assistance of **Google Gemini**, with manual testing, validation, and adjustments performed on Windows 11.
